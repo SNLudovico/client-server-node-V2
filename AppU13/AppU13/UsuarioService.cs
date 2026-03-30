@@ -41,7 +41,7 @@ namespace AppU13
                 var json = JsonSerializer.Serialize(dados);
                 var conteudo = new StringContent(json, Encoding.UTF8, "application/json");
 
-                var resposta = await client.PostAsync($"{apiUrl}/cadastro-usuarios", conteudo);
+                var resposta = await client.PostAsync($"{apiUrl}/usuarios", conteudo);
                 return resposta.IsSuccessStatusCode;
             }
         }
