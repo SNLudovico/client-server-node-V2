@@ -3,7 +3,7 @@ const Produto = require('./Produto');
 
 class ProdutoRepository {
     async listarTodos() {
-        const sql = "SELECT id, data_cadastro, descricao, quantidade, preco FROM produtos";
+        const sql = "SELECT * FROM produtos";
         const [rows] = await db.execute(sql);
         
         // Mapeia as linhas do banco para instâncias da classe Produto na ordem correta
@@ -11,8 +11,8 @@ class ProdutoRepository {
             p.id, 
             p.data_cadastro, 
             p.descricao, 
-            p.valor, 
-            p.quantidade
+            p.quantidade, 
+            p.preco
         ));
     }
 

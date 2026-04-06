@@ -1,6 +1,7 @@
 const express = require('express');
 const AuthController = require('./AuthController');
 const ProdutoController = require('./ProdutoController');
+const ClienteController = require('./ClienteController');
 
 const app = express();
 app.use(express.json());
@@ -22,7 +23,12 @@ app.post('/produtos', AuthController.verificarToken, AuthController.autorizarGer
 app.put('/produtos/:id', AuthController.verificarToken, AuthController.autorizarGerente, (req, res) => ProdutoController.atualizar(req, res));
 app.delete('/produtos/:id', AuthController.verificarToken, AuthController.autorizarGerente, (req, res) => ProdutoController.deletar(req, res));
 
-//####################################################################
+//###################################################################
+// Módulo clientes (Acesso restrito a Gerentes)
+app.get('/clientes', AuthController.verificarToken, AuthController.autorizarGerente, (req, res) => ClienteController.listar(req, res));
+app.post('/clientes', AuthController.verificarToken, AuthController.autorizarGerente, (req, res) => ClienteController.cadastrar(req, res));
+app.put('/clientes/:id', AuthController.verificarToken, AuthController.autorizarGerente, (req, res) => ClienteController.atualizar(req, res));
+app.delete('/clientes/:id', AuthController.verificarToken, AuthController.autorizarGerente, (req, res) => ClienteController.deletar(req, res));
 //Api
 app.listen(3000, '0.0.0.0', () => {
     console.log("Servidor rodando na porta 3000");

@@ -3,24 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\13112\\Desktop\\client-server-node\\AppU13\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{1C9DF9A0-6274-49AE-A3B0-32D79B8E210E}|AppU13\\AppU13.csproj|c:\\users\\13112\\desktop\\client-server-node\\appu13\\appu13\\telausuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1C9DF9A0-6274-49AE-A3B0-32D79B8E210E}|AppU13\\AppU13.csproj|solutionrelative:appu13\\telausuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1C9DF9A0-6274-49AE-A3B0-32D79B8E210E}|AppU13\\AppU13.csproj|C:\\Users\\13112\\Desktop\\client-server-node\\AppU13\\appu13\\telaprodutos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C9DF9A0-6274-49AE-A3B0-32D79B8E210E}|AppU13\\AppU13.csproj|solutionrelative:appu13\\telaprodutos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1C9DF9A0-6274-49AE-A3B0-32D79B8E210E}|AppU13\\AppU13.csproj|C:\\Users\\13112\\Desktop\\client-server-node\\AppU13\\appu13\\telausuarios.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1C9DF9A0-6274-49AE-A3B0-32D79B8E210E}|AppU13\\AppU13.csproj|solutionrelative:appu13\\telausuarios.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1C9DF9A0-6274-49AE-A3B0-32D79B8E210E}|AppU13\\AppU13.csproj|C:\\Users\\13112\\Desktop\\client-server-node\\AppU13\\appu13\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C9DF9A0-6274-49AE-A3B0-32D79B8E210E}|AppU13\\AppU13.csproj|solutionrelative:appu13\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1C9DF9A0-6274-49AE-A3B0-32D79B8E210E}|AppU13\\AppU13.csproj|C:\\Users\\13112\\Desktop\\client-server-node\\AppU13\\appu13\\telausuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{1C9DF9A0-6274-49AE-A3B0-32D79B8E210E}|AppU13\\AppU13.csproj|solutionrelative:appu13\\telausuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{1C9DF9A0-6274-49AE-A3B0-32D79B8E210E}|AppU13\\AppU13.csproj|c:\\users\\13112\\desktop\\client-server-node\\appu13\\appu13\\telaprodutos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1C9DF9A0-6274-49AE-A3B0-32D79B8E210E}|AppU13\\AppU13.csproj|solutionrelative:appu13\\telaprodutos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1C9DF9A0-6274-49AE-A3B0-32D79B8E210E}|AppU13\\AppU13.csproj|C:\\Users\\13112\\Desktop\\client-server-node\\AppU13\\appu13\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1C9DF9A0-6274-49AE-A3B0-32D79B8E210E}|AppU13\\AppU13.csproj|solutionrelative:appu13\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1C9DF9A0-6274-49AE-A3B0-32D79B8E210E}|AppU13\\AppU13.csproj|C:\\Users\\13112\\Desktop\\client-server-node\\AppU13\\appu13\\telagerencial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{1C9DF9A0-6274-49AE-A3B0-32D79B8E210E}|AppU13\\AppU13.csproj|solutionrelative:appu13\\telagerencial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{1C9DF9A0-6274-49AE-A3B0-32D79B8E210E}|AppU13\\AppU13.csproj|C:\\Users\\13112\\Desktop\\client-server-node\\AppU13\\appu13\\produtoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C9DF9A0-6274-49AE-A3B0-32D79B8E210E}|AppU13\\AppU13.csproj|solutionrelative:appu13\\produtoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,7 +26,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -38,64 +34,54 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "TelaUsuarios.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\13112\\Desktop\\client-server-node\\AppU13\\AppU13\\TelaUsuarios.Designer.cs",
-              "RelativeDocumentMoniker": "AppU13\\TelaUsuarios.Designer.cs",
-              "ToolTip": "C:\\Users\\13112\\Desktop\\client-server-node\\AppU13\\AppU13\\TelaUsuarios.Designer.cs",
-              "RelativeToolTip": "AppU13\\TelaUsuarios.Designer.cs",
-              "ViewState": "AgIAAGMAAAAAAAAAAAAowHEAAACMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-23T19:59:58.047Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "TelaUsuarios.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\13112\\Desktop\\client-server-node\\AppU13\\AppU13\\TelaUsuarios.cs",
-              "RelativeDocumentMoniker": "AppU13\\TelaUsuarios.cs",
-              "ToolTip": "C:\\Users\\13112\\Desktop\\client-server-node\\AppU13\\AppU13\\TelaUsuarios.cs [Design]",
-              "RelativeToolTip": "AppU13\\TelaUsuarios.cs [Design]",
+              "Title": "TelaProdutos.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\13112\\Desktop\\client-server-node\\AppU13\\AppU13\\TelaProdutos.cs",
+              "RelativeDocumentMoniker": "AppU13\\TelaProdutos.cs",
+              "ToolTip": "C:\\Users\\13112\\Desktop\\client-server-node\\AppU13\\AppU13\\TelaProdutos.cs [Design]",
+              "RelativeToolTip": "AppU13\\TelaProdutos.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-23T14:00:16.676Z",
+              "WhenOpened": "2026-03-31T13:46:45.759Z",
               "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "UsuarioService.cs",
-              "DocumentMoniker": "C:\\Users\\13112\\Desktop\\client-server-node\\AppU13\\AppU13\\UsuarioService.cs",
-              "RelativeDocumentMoniker": "AppU13\\UsuarioService.cs",
-              "ToolTip": "C:\\Users\\13112\\Desktop\\client-server-node\\AppU13\\AppU13\\UsuarioService.cs",
-              "RelativeToolTip": "AppU13\\UsuarioService.cs",
-              "ViewState": "AgIAADUAAAAAAAAAAAAcwEAAAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-23T12:38:41.196Z"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "TelaUsuarios.cs",
-              "DocumentMoniker": "C:\\Users\\13112\\Desktop\\client-server-node\\AppU13\\AppU13\\TelaUsuarios.cs",
-              "RelativeDocumentMoniker": "AppU13\\TelaUsuarios.cs",
-              "ToolTip": "C:\\Users\\13112\\Desktop\\client-server-node\\AppU13\\AppU13\\TelaUsuarios.cs",
-              "RelativeToolTip": "AppU13\\TelaUsuarios.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAgAAAAAAAAAA==",
+              "Title": "TelaProdutos.cs",
+              "DocumentMoniker": "C:\\Users\\13112\\Desktop\\client-server-node\\AppU13\\AppU13\\TelaProdutos.cs",
+              "RelativeDocumentMoniker": "AppU13\\TelaProdutos.cs",
+              "ToolTip": "C:\\Users\\13112\\Desktop\\client-server-node\\AppU13\\AppU13\\TelaProdutos.cs",
+              "RelativeToolTip": "AppU13\\TelaProdutos.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAApwD0AAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-23T11:53:57.965Z",
+              "WhenOpened": "2026-03-31T13:51:15.243Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "TelaGerencial.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\13112\\Desktop\\client-server-node\\AppU13\\AppU13\\TelaGerencial.cs",
-              "RelativeDocumentMoniker": "AppU13\\TelaGerencial.cs",
-              "ToolTip": "C:\\Users\\13112\\Desktop\\client-server-node\\AppU13\\AppU13\\TelaGerencial.cs [Design]",
-              "RelativeToolTip": "AppU13\\TelaGerencial.cs [Design]",
+              "DocumentIndex": 1,
+              "Title": "Produto.cs",
+              "DocumentMoniker": "C:\\Users\\13112\\Desktop\\client-server-node\\AppU13\\AppU13\\Produto.cs",
+              "RelativeDocumentMoniker": "AppU13\\Produto.cs",
+              "ToolTip": "C:\\Users\\13112\\Desktop\\client-server-node\\AppU13\\AppU13\\Produto.cs",
+              "RelativeToolTip": "AppU13\\Produto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-23T13:23:27.53Z"
+              "WhenOpened": "2026-03-31T13:30:45.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProdutoService.cs",
+              "DocumentMoniker": "C:\\Users\\13112\\Desktop\\client-server-node\\AppU13\\AppU13\\ProdutoService.cs",
+              "RelativeDocumentMoniker": "AppU13\\ProdutoService.cs",
+              "ToolTip": "C:\\Users\\13112\\Desktop\\client-server-node\\AppU13\\AppU13\\ProdutoService.cs",
+              "RelativeToolTip": "AppU13\\ProdutoService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBQAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T13:33:09.383Z",
+              "EditorCaption": ""
             }
           ]
         }
