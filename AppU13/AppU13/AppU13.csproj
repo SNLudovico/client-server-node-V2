@@ -77,6 +77,14 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="AuthService.cs" />
+    <Compile Include="Cliente.cs" />
+    <Compile Include="ClienteService.cs" />
+    <Compile Include="TelaClientes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TelaClientes.Designer.cs">
+      <DependentUpon>TelaClientes.cs</DependentUpon>
+    </Compile>
     <Compile Include="TelaProdutos.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -114,6 +122,9 @@
     <Compile Include="Usuario.cs" />
     <Compile Include="ProdutoService.cs" />
     <Compile Include="UsuarioService.cs" />
+    <EmbeddedResource Include="TelaClientes.resx">
+      <DependentUpon>TelaClientes.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="TelaProdutos.resx">
       <DependentUpon>TelaProdutos.cs</DependentUpon>
     </EmbeddedResource>

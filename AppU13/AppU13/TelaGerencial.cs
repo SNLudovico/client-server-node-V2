@@ -32,5 +32,11 @@ namespace AppU13
             TelaProdutos tela = new TelaProdutos();
             tela.ShowDialog();
         }
+
+        private void clientesToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            TelaClientes tela = new TelaClientes();
+            tela.ShowDialog();
+        }
     }
 }

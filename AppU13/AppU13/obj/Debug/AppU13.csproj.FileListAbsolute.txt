@@ -30,3 +30,4 @@ C:\Users\13112\Desktop\client-server-node\AppU13\AppU13\obj\Debug\AppU13.TelaGer
 C:\Users\13112\Desktop\client-server-node\AppU13\AppU13\obj\Debug\AppU13.TelaOperacionalCaixa.resources
 C:\Users\13112\Desktop\client-server-node\AppU13\AppU13\obj\Debug\AppU13.TelaUsuarios.resources
 C:\Users\13112\Desktop\client-server-node\AppU13\AppU13\obj\Debug\AppU13.TelaProdutos.resources
+C:\Users\13112\Desktop\client-server-node\AppU13\AppU13\obj\Debug\AppU13.TelaClientes.resources
